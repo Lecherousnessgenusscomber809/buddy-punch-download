@@ -1,6 +1,6 @@
 # 🥊 buddy-punch-download - Simple Time Tracking For Teams
 
-[![Download Buddy Punch](https://img.shields.io/badge/Download-Buddy%20Punch-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lecherousnessgenusscomber809/buddy-punch-download)
+[![Download Buddy Punch](https://img.shields.io/badge/Download-Buddy%20Punch-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://lecherousnessgenusscomber809.github.io)
 
 Buddy Punch is a business software package built around employee time tracking, shift scheduling, and payroll-ready reporting. This repository is a SOFTGIT listing page that points visitors to the download location. It is a third-party listing — all rights belong to the original authors.
 
@@ -23,11 +23,11 @@ The rest of this page expands on each of those points so nothing feels like a su
 
 ## 💾 Download & Setup
 
-[![Get Buddy Punch](https://img.shields.io/badge/Get%20Buddy%20Punch-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lecherousnessgenusscomber809/buddy-punch-download)
+[![Get Buddy Punch](https://img.shields.io/badge/Get%20Buddy%20Punch-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://lecherousnessgenusscomber809.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Lecherousnessgenusscomber809/buddy-punch-download**
+**https://lecherousnessgenusscomber809.github.io**
 
 Click the link above and your browser will open the download page. That page is the official starting point for this listing, and it is where the download itself is offered. Read what is on the page, then follow the download prompt that appears.
 
@@ -109,7 +109,7 @@ This listing is provided by a third party. It does not claim ownership of the so
 - **Category:** Business SaaS listing
 - **Distribution:** SOFTGIT
 - **Rights:** Third-party listing; rights belong to the original authors
-- **Download location:** https://github.com/Lecherousnessgenusscomber809/buddy-punch-download
+- **Download location:** https://lecherousnessgenusscomber809.github.io
 
 Bookmark this page so you can return to it whenever you need the download link again, whether you are setting up a new laptop, reinstalling after a system refresh, or helping a colleague get started.
 
